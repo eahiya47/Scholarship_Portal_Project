@@ -459,8 +459,8 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 For questions or support:
 - **Email**: eahiya007@gmail.com
-- **LinkedIn**: [Your Profile](https://www.linkedin.com/in/eahiya/)
-- **GitHub**: [Your GitHub](https://github.com/eahiya47)
+- **LinkedIn**: [Connect with Me](https://www.linkedin.com/in/eahiya/)
+- **GitHub**: [Explore Me](https://github.com/eahiya47)
 
 ---
 
