@@ -2856,3 +2856,58 @@ textarea.form-control-modern::placeholder {
   color: #e2e8f0 !important;
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
 }
+
+/* Dark table theme */
+.table {
+  background-color: transparent !important;
+  color: #e6edf3;
+}
+
+.table thead {
+  background-color: #0f172a; /* dark header */
+  color: #cbd5f5;
+}
+
+.table tbody tr {
+  background-color: #111827; /* row background */
+  border-color: #1f2937;
+}
+
+.table tbody tr:hover {
+  background-color: #1e293b !important;
+}
+
+.table td,
+.table th {
+  border-color: #1f2937 !important;
+}
+
+.custom-dark-card {
+  background-color: #111827;
+  color: #e5e7eb;
+  border: 1px solid #1f2937;
+}
+
+.table-responsive {
+  background-color: transparent;
+}
+
+.btn-outline-secondary {
+  color: #cbd5f5;
+  border-color: #334155;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #1e293b;
+  color: #fff;
+}
+
+.btn-outline-primary {
+  border-color: #3b82f6;
+  color: #3b82f6;
+}
+
+.btn-outline-primary:hover {
+  background-color: #3b82f6;
+  color: white;
+}

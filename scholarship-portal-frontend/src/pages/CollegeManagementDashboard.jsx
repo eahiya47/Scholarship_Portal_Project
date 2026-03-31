@@ -532,7 +532,7 @@ const CollegeManagementDashboard = () => {
         {selectedInsight && !insightLoading && (
           <div className="row g-4">
             <div className="col-lg-4">
-              <div className="border rounded-4 p-3 h-100 bg-light text-dark">
+              <div className="border rounded-4 p-3 h-100 custom-dark-card">
                 <div className="small text-secondary mb-2">Profile Readiness</div>
                 <div className="display-6 fw-semibold mb-2 text-dark">{selectedInsight.profileStrength?.overallScore || 0}%</div>
                 <div className="mb-2 text-dark"><strong>{selectedInsight.profileStrength?.strengthLevel || 'UNKNOWN'}</strong></div>

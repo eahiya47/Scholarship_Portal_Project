@@ -277,7 +277,7 @@ const Scholarships = ({ isAdminView }) => {
                   <div className="mb-3">
                     <div className="d-flex align-items-center mb-2">
                       <FaMoneyBillWave className="me-2" />
-                      <h4 className="mb-0 fw-bold text-primary">${s.amount}</h4>
+                      <h4 className="mb-0 fw-bold text-primary">₹{s.amount}</h4>
                     </div>
                   </div>
 
@@ -433,7 +433,7 @@ const Scholarships = ({ isAdminView }) => {
 
               <Col md={6}>
                 <Form.Group className="mb-4">
-                  <Form.Label>Amount ($)</Form.Label>
+                  <Form.Label>Amount (₹)</Form.Label>
                   <Form.Control
                     type="number"
                     className="form-control-modern"
