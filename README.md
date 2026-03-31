@@ -21,23 +21,6 @@ A comprehensive **Scholarship Management System** built with modern enterprise a
 
 ---
 
-## 📋 **Table of Contents**
-
-1. [Features](#features)
-2. [Technology Stack](#technology-stack)
-3. [Prerequisites](#prerequisites)
-4. [Installation](#installation)
-5. [Configuration](#configuration)
-6. [Running the Application](#running-the-application)
-7. [Docker Deployment](#docker-deployment)
-8. [API Documentation](#api-documentation)
-9. [Testing](#testing)
-10. [Production Deployment](#production-deployment)
-11. [Security](#security)
-12. [Troubleshooting](#troubleshooting)
-
----
-
 ## ✨ **Features**
 
 ### 🎯 **Core Features**
