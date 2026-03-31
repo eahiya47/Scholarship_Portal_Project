@@ -458,7 +458,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## 👥 **Contributors**
 
-- **Your Name** - *Full Stack Developer* - [GitHub](https://github.com/yourusername)
+- **Mohamed Eahiya** - *Full Stack Developer* - [GitHub](https://github.com/eahiya47)
 
 ---
 
@@ -475,9 +475,9 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 ## 📧 **Contact**
 
 For questions or support:
-- **Email**: your.email@example.com
-- **LinkedIn**: [Your Profile](https://linkedin.com/in/yourprofile)
-- **GitHub**: [Your GitHub](https://github.com/yourusername)
+- **Email**: eahiya007@gmail.com
+- **LinkedIn**: [Your Profile](https://www.linkedin.com/in/eahiya/)
+- **GitHub**: [Your GitHub](https://github.com/eahiya47)
 
 ---
 
